@@ -1,0 +1,29 @@
+{
+  "models": [
+    {
+      "title": "CodeLlama 7B (Local)",
+      "provider": "ollama",
+      "model": "codellama:7b",
+      "apiBase": "http://localhost:11434"
+    },
+    {
+      "title": "DeepSeek Coder (Local)",
+      "provider": "ollama",
+      "model": "deepseek-coder:6.7b",
+      "apiBase": "http://localhost:11434"
+    },
+    {
+      "title": "Llama 3 8B (Local)",
+      "provider": "ollama",
+      "model": "llama3:8b",
+      "apiBase": "http://localhost:11434"
+    }
+  ],
+  "tabAutocompleteModel": {
+    "title": "Phi-3 Mini (Fast)",
+    "provider": "ollama",
+    "model": "phi3:mini",
+    "apiBase": "http://localhost:11434"
+  },
+  "allowAnonymousTelemetry": false
+}
